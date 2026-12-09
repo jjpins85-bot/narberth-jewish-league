@@ -1,0 +1,6 @@
+week,team_a,team_b,a_before,b_before,a_if_win,a_if_loss,b_if_win,b_if_loss,leverage
+14,Scott Hershorin,Blake Snyder,0.0,1.0,0.0,0.0,1.0,1.0,0.0
+14,Stephen Moss,Michael Needles,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+14,Jason Needles,Nick Yuelys,1.0,0.0,1.0,1.0,0.0,0.0,0.0
+14,Brent Cohen,Jacob Hare,1.0,0.0,1.0,1.0,0.0,0.0,0.0
+14,Tracy Needles,Bobby Jaffe,0.576,0.424,1.0,0.0,1.0,0.0,2.0

@@ -1,0 +1,19 @@
+season,week,trade_id,owner,role,partner,record_at_trade,playoff_odds_before,received,starter_pts_received_rest_of_season,made_playoffs,final_finish,won_title
+2018,7,2018-T1,Blake Snyder,Even swap,Jacob Hare,4-2,0.9,Royce Freeman (RB),0.0,Y,4,N
+2018,7,2018-T1,Jacob Hare,Even swap,Blake Snyder,4-2,0.853,Doug Baldwin (WR),6.5,Y,6,N
+2018,9,2018-T2,Jacob Hare,Even swap,Stephen Moss,5-3,0.874,Ezekiel Elliott (RB); Jimmy Graham (TE); Cowboys D/ST (D/ST),130.0,Y,6,N
+2018,9,2018-T2,Stephen Moss,Even swap,Jacob Hare,5-3,0.911,Bears D/ST (D/ST); Eric Ebron (TE); Le'Veon Bell (RB),114.8,Y,3,N
+2020,5,2020-T1,Brent Cohen,Seller,Jacob Hare,1-3,0.203,Antonio Gibson (RB); Justin Jefferson (WR),156.1,N,8,N
+2020,5,2020-T1,Jacob Hare,Buyer,Brent Cohen,3-1,0.885,Aaron Rodgers (QB),233.8,Y,2,N
+2021,7,2021-T1,Blake Snyder,Even swap,Jason Needles,0-6,0.016,Robert Woods (WR); Dak Prescott (QB),142.4,N,8,N
+2021,7,2021-T1,Jason Needles,Even swap,Blake Snyder,2-4,0.228,Nick Chubb (RB); Ryan Tannehill (QB),92.4,Y,5,N
+2022,7,2022-T1,Jason Needles,Buyer,Mallory Needles,5-1,0.993,Trevor Lawrence (QB),44.7,Y,2,N
+2022,7,2022-T1,Mallory Needles,Seller,Jason Needles,2-4,0.412,Kirk Cousins (QB),2.2,N,9,N
+2024,4,2024-T1,Blake Snyder,Even swap,Stephen Moss,1-2,0.251,Josh Jacobs (RB),175.0,Y,2,N
+2024,4,2024-T1,Stephen Moss,Even swap,Blake Snyder,0-3,0.129,,0,N,9,N
+2024,4,2024-T2,Brent Cohen,Buyer,Stephen Moss,2-1,0.847,,0,Y,4,N
+2024,4,2024-T2,Stephen Moss,Seller,Brent Cohen,0-3,0.129,Terry McLaurin (WR),129.9,N,9,N
+2024,8,2024-T3,Blake Snyder,Buyer,Mallory Needles,4-3,0.721,Pat Freiermuth (TE),0.0,Y,2,N
+2024,8,2024-T3,Mallory Needles,Seller,Blake Snyder,1-6,0.001,Aaron Rodgers (QB),0.0,N,10,N
+2025,3,2025-T1,Jason Needles,Even swap,Tracy Needles,0-2,0.219,Omarion Hampton (RB); Tucker Kraft (TE),126.0,N,7,N
+2025,3,2025-T1,Tracy Needles,Even swap,Jason Needles,0-2,0.208,Isiah Pacheco (RB); Justin Herbert (QB),179.2,N,8,N

@@ -1,0 +1,66 @@
+owner,kind,mid_pack,skill,rank,of,detail
+Alex Perilstein,Strength,N,Consistency,2,16,weekly scores typically swing 19 points
+Alex Perilstein,Strength,N,Close games,2,14,7-3 in games decided by under 5 points
+Alex Perilstein,Strength,N,Playoffs,2,13,5-3 in playoff games
+Alex Perilstein,Weakness,N,Luck,16,16,-0.7 wins a season vs what the scoring deserved
+Alex Perilstein,Weakness,N,Drafting,12,15,-1.0 spots per pick vs a typical pick at that price or slot
+Blake Snyder,Strength,N,Consistency,3,16,weekly scores typically swing 20 points
+Blake Snyder,Strength,N,Close games,4,14,10-6 in games decided by under 5 points
+Blake Snyder,Strength,N,Playoffs,4,13,7-5 in playoff games
+Blake Snyder,Weakness,N,Scoring,15,16,-7.2 pts/game vs league average
+Blake Snyder,Weakness,N,Drafting,14,15,-1.6 spots per pick vs a typical pick at that price or slot
+Brent Cohen,Strength,N,Lineups,3,10,"86.6% lineup efficiency, 17.3 pts/week left on the bench"
+Brent Cohen,Weakness,N,Waiver wire,8,10,239 starter points a season from undrafted pickups
+Jacob Hare,Strength,N,Scoring,1,16,+11.6 pts/game vs league average
+Jacob Hare,Strength,N,Finishing,1,16,+6.0 pts/game better in the second half than the first
+Jacob Hare,Strength,N,Lineups,1,10,"89.5% lineup efficiency, 13.7 pts/week left on the bench"
+Jacob Hare,Weakness,N,Close games,14,14,9-17 in games decided by under 5 points
+Jacob Hare,Weakness,N,Playoffs,12,13,6-13 in playoff games
+Jacob Hare,Weakness,N,Drafting,13,15,-1.3 spots per pick vs a typical pick at that price or slot
+Jason Needles,Strength,N,Finishing,2,16,+5.1 pts/game better in the second half than the first
+Jason Needles,Strength,N,Scoring,3,16,+5.3 pts/game vs league average
+Jason Needles,Strength,N,Waiver wire,3,10,337 starter points a season from undrafted pickups
+Jason Needles,Weakness,N,Close games,11,14,12-18 in games decided by under 5 points
+Jeff Needles,Strength,N,Luck,1,16,+0.8 wins a season vs what the scoring deserved
+Jeff Needles,Strength,N,Consistency,4,16,weekly scores typically swing 20 points
+Jeff Needles,Weakness,N,Playoffs,13,13,2-9 in playoff games
+Jeff Needles,Weakness,N,Finishing,15,16,5.7 pts/game worse in the second half than the first
+Jeremy Hare,Strength,N,Scoring,2,16,+5.4 pts/game vs league average
+Jeremy Hare,Strength,N,Finishing,3,16,+3.1 pts/game better in the second half than the first
+Jeremy Hare,Strength,N,Drafting,3,15,+2.8 spots per pick vs a typical pick at that price or slot
+Jeremy Hare,Weakness,N,Consistency,16,16,weekly scores typically swing 24 points
+Larry Levin,Strength,N,Consistency,1,16,weekly scores typically swing 19 points
+Larry Levin,Weakness,N,Luck,15,16,-0.5 wins a season vs what the scoring deserved
+Larry Levin,Weakness,N,Scoring,14,16,-7.0 pts/game vs league average
+Larry Levin,Weakness,N,Finishing,13,16,4.9 pts/game worse in the second half than the first
+Mallory Needles,Strength,Y,Finishing,7,16,+0.9 pts/game better in the second half than the first
+Mallory Needles,Weakness,N,Waiver wire,10,10,137 starter points a season from undrafted pickups
+Mallory Needles,Weakness,N,Consistency,15,16,weekly scores typically swing 23 points
+Mallory Needles,Weakness,N,Close games,13,14,7-12 in games decided by under 5 points
+Michael Hare,Strength,N,Drafting,2,15,+3.3 spots per pick vs a typical pick at that price or slot
+Michael Hare,Weakness,Y,Finishing,10,16,0.9 pts/game worse in the second half than the first
+Michael Needles,Strength,N,Lineups,2,10,"87.1% lineup efficiency, 14.6 pts/week left on the bench"
+Michael Needles,Strength,N,Luck,4,16,+0.2 wins a season vs what the scoring deserved
+Michael Needles,Weakness,N,Drafting,15,15,-1.7 spots per pick vs a typical pick at that price or slot
+Michael Needles,Weakness,N,Waiver wire,9,10,211 starter points a season from undrafted pickups
+Michael Needles,Weakness,N,Finishing,12,16,3.6 pts/game worse in the second half than the first
+Nick Yuelys,Strength,N,Close games,5,14,11-7 in games decided by under 5 points
+Nick Yuelys,Weakness,N,Lineups,10,10,"81.5% lineup efficiency, 20.9 pts/week left on the bench"
+Nick Yuelys,Weakness,N,Finishing,16,16,9.2 pts/game worse in the second half than the first
+Nick Yuelys,Weakness,N,Scoring,16,16,-10.1 pts/game vs league average
+Rob Block,Strength,N,Drafting,1,15,+5.4 spots per pick vs a typical pick at that price or slot
+Rob Block,Weakness,N,Finishing,14,16,5.2 pts/game worse in the second half than the first
+Rob Block,Weakness,N,Consistency,14,16,weekly scores typically swing 23 points
+Rob Block,Weakness,N,Playoffs,10,13,3-4 in playoff games
+Scott Hershorin,Strength,N,Waiver wire,1,10,432 starter points a season from undrafted pickups
+Scott Hershorin,Strength,N,Scoring,4,16,+4.0 pts/game vs league average
+Scott Hershorin,Weakness,N,Luck,13,16,-0.3 wins a season vs what the scoring deserved
+Scott Hershorin,Weakness,N,Close games,10,14,11-12 in games decided by under 5 points
+Stephen Moss,Strength,N,Close games,1,14,15-5 in games decided by under 5 points
+Stephen Moss,Strength,N,Luck,3,16,+0.4 wins a season vs what the scoring deserved
+Stephen Moss,Strength,N,Playoffs,3,13,23-15 in playoff games
+Stephen Moss,Weakness,N,Lineups,8,10,"84.1% lineup efficiency, 19.4 pts/week left on the bench"
+Tracy Needles,Strength,N,Playoffs,1,13,19-10 in playoff games
+Tracy Needles,Weakness,N,Luck,14,16,-0.4 wins a season vs what the scoring deserved
+Tracy Needles,Weakness,N,Close games,12,14,16-25 in games decided by under 5 points
+Tracy Needles,Weakness,N,Scoring,12,16,-4.8 pts/game vs league average
